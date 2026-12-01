@@ -1,6 +1,11 @@
 import Link from 'next/link'
 import type { TarievenGroep } from '@/lib/content'
 
+const cuppingSessionLabels: Partial<Record<string, string>> = {
+  'cupping-25-euro': 'Cupping (alleen cups)',
+  'cupping-40-euro': 'Cupping (+massage met cup)',
+}
+
 type SessionStepProps = {
   groep: TarievenGroep
 }
@@ -23,7 +28,7 @@ export default function SessionStep({ groep }: SessionStepProps) {
             className="flex items-center justify-between px-5 py-4 bg-white rounded-[8px] shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200"
           >
             <span className="text-[15px] text-brand-black font-medium">
-              {rij.behandeling} · {rij.duur}
+              {cuppingSessionLabels[rij.calSlug] ?? rij.behandeling} · {rij.duur}
             </span>
             <span className="text-[15px] font-bold text-brand-black">{rij.prijs}</span>
           </Link>
