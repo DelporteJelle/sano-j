@@ -10,6 +10,11 @@ export const metadata: Metadata = {
     'Bekijk alle prijzen voor massagebehandelingen bij Sano-J in Merelbeke: ontspanningsmassage, sportmassage, cupping en medical taping.',
 }
 
+const cuppingPriceListLabels: Partial<Record<string, string>> = {
+  'cupping-25-euro': 'Cupping (alleen cups)',
+  'cupping-40-euro': 'Cupping (+massage met cup)',
+}
+
 export default function TarievenPage() {
   return (
     <>
@@ -54,7 +59,9 @@ export default function TarievenPage() {
                         key={`${rij.behandeling}-${rij.duur}`}
                         className={i % 2 === 0 ? 'bg-white' : 'bg-cream'}
                       >
-                        <td className="w-[60%] px-6 py-3 text-[14px] text-brand-black">{rij.behandeling}</td>
+                        <td className="w-[60%] px-6 py-3 text-[14px] text-brand-black">
+                          {cuppingPriceListLabels[rij.calSlug] ?? rij.behandeling}
+                        </td>
                         <td className="w-[18%] px-4 py-3 text-[13px] text-brand-gray text-center">{rij.duur}</td>
                         <td className="w-[22%] px-6 py-3 text-[14px] font-bold text-brand-black text-right">{rij.prijs}</td>
                       </tr>
