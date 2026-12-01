@@ -38,7 +38,7 @@ export default function TarievenPage() {
           <SectionHeader
             tag="Overzicht"
             title="Prijslijst"
-            subtitle="Alle prijzen zijn inclusief btw. Betaling ter plaatse na de behandeling."
+            subtitle="Alle prijzen zijn inclusief btw. Betaling ter plaatse na de behandeling. Cash of Payconiq."
             className="mb-14"
           />
           <div className="grid md:grid-cols-2 gap-8">
