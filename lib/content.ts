@@ -99,7 +99,7 @@ export const BEHANDELINGEN: Behandeling[] = [
   {
     slug: 'medical-taping',
     naam: 'Medical Taping',
-    tagline: 'Ondersteuning die beweegt met jou.',
+    tagline: 'Ondersteuning die meebeweegt.',
     beschrijving:
       'Medical taping ondersteunt spieren en gewrichten zonder de beweging te beperken. De elastische tape stimuleert de huid en bevordert de doorbloeding. Ideaal als aanvulling op massage of als herstelondersteuning.',
     indicaties: ['Sportblessures', 'Gewrichtspijn', 'Zwelling', 'Postoperatief herstel'],
