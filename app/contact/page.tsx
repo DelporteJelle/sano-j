@@ -32,6 +32,14 @@ export default function ContactPage() {
               <li>📞 <a href={CONTACT_INFO.phoneHref} className="hover:text-brand-black">{CONTACT_INFO.phone}</a></li>
               <li>📧 <a href={`mailto:${CONTACT_INFO.email}`} className="hover:text-brand-black">{CONTACT_INFO.email}</a></li>
               <li>📍 {CONTACT_INFO.address}</li>
+              <li className="flex items-start gap-2">
+                <span aria-hidden="true">⌚</span>
+                <div>
+                  <p>Maandag tem vrijdag: van 10u tem 20u</p>
+                  <p>Zaterdag: 1 op 2 van 9u30 tem 12u30</p>
+                  <p>Zondag: gesloten</p>
+                </div>
+              </li>
             </ul>
             <div className="mt-5 pt-5 border-t border-gray-100 flex gap-4">
               <a href={CONTACT_INFO.facebook} target="_blank" rel="noopener noreferrer"
