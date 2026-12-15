@@ -46,6 +46,7 @@ export const OPENING_HOURS = {
 export const NAV_LINKS = [
   { label: 'Behandelingen', href: '/behandelingen' },
   { label: 'Tarieven', href: '/tarieven' },
+  { label: 'Cadeaubon', href: '/cadeaubon' },
   { label: 'Over mij', href: '/over-mij' },
   { label: 'Reviews', href: '/reviews' },
   { label: 'Contact', href: '/contact' },
